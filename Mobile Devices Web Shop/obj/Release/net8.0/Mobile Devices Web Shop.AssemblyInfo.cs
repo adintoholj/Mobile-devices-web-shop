@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mobile Devices Web Shop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ce977ed4f0ea07a0519fedec255dbead3360af0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mobile Devices Web Shop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mobile Devices Web Shop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -3,8 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|c:\\users\\ad\\desktop\\mobile devices web shop\\mobile devices web shop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|solutionrelative:mobile devices web shop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|c:\\users\\ad\\desktop\\mobile devices web shop\\mobile devices web shop\\models\\mobilewebshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|solutionrelative:mobile devices web shop\\models\\mobilewebshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|c:\\users\\ad\\desktop\\mobile devices web shop\\mobile devices web shop\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|solutionrelative:mobile devices web shop\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|c:\\users\\ad\\desktop\\mobile devices web shop\\mobile devices web shop\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|solutionrelative:mobile devices web shop\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|c:\\users\\ad\\desktop\\mobile devices web shop\\mobile devices web shop\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|solutionrelative:mobile devices web shop\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|c:\\users\\ad\\desktop\\mobile devices web shop\\mobile devices web shop\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|solutionrelative:mobile devices web shop\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|c:\\users\\ad\\desktop\\mobile devices web shop\\mobile devices web shop\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|solutionrelative:mobile devices web shop\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|c:\\users\\ad\\desktop\\mobile devices web shop\\mobile devices web shop\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|solutionrelative:mobile devices web shop\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|c:\\users\\ad\\desktop\\mobile devices web shop\\mobile devices web shop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|solutionrelative:mobile devices web shop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|c:\\users\\ad\\desktop\\mobile devices web shop\\mobile devices web shop\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|solutionrelative:mobile devices web shop\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|c:\\users\\ad\\desktop\\mobile devices web shop\\mobile devices web shop\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|solutionrelative:mobile devices web shop\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|c:\\users\\ad\\desktop\\mobile devices web shop\\mobile devices web shop\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -13,6 +49,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|c:\\users\\ad\\desktop\\mobile devices web shop\\mobile devices web shop\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|solutionrelative:mobile devices web shop\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|c:\\users\\ad\\desktop\\mobile devices web shop\\mobile devices web shop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|solutionrelative:mobile devices web shop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{87979D8C-DD87-4FBE-AB75-08787179E8A2}|Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj|c:\\users\\ad\\desktop\\mobile devices web shop\\mobile devices web shop\\mobile devices web shop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -26,7 +66,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -35,6 +75,133 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "Mobile Devices Web Shop\\Models\\Users.cs",
+              "ToolTip": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Models\\Users.cs",
+              "RelativeToolTip": "Mobile Devices Web Shop\\Models\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T09:15:00.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Mobile Devices Web Shop\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Mobile Devices Web Shop\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T09:12:31.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Mobile Devices Web Shop\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Mobile Devices Web Shop\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T09:07:30.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\appsettings.json",
+              "RelativeDocumentMoniker": "Mobile Devices Web Shop\\appsettings.json",
+              "ToolTip": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\appsettings.json",
+              "RelativeToolTip": "Mobile Devices Web Shop\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-05T01:20:46.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Mobile Devices Web Shop\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Mobile Devices Web Shop\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T01:14:27.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Mobile Devices Web Shop\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Models\\User.cs",
+              "RelativeToolTip": "Mobile Devices Web Shop\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T01:12:15.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MobileWebShopContext.cs",
+              "DocumentMoniker": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Models\\MobileWebShopContext.cs",
+              "RelativeDocumentMoniker": "Mobile Devices Web Shop\\Models\\MobileWebShopContext.cs",
+              "ToolTip": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Models\\MobileWebShopContext.cs",
+              "RelativeToolTip": "Mobile Devices Web Shop\\Models\\MobileWebShopContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T01:11:52.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Mobile Devices Web Shop\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Mobile Devices Web Shop\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T09:09:02.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Mobile Devices Web Shop\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Mobile Devices Web Shop\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T09:09:03.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Mobile Devices Web Shop\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Mobile Devices Web Shop\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T01:13:04.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "CartItem.cs",
               "DocumentMoniker": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Models\\CartItem.cs",
               "RelativeDocumentMoniker": "Mobile Devices Web Shop\\Models\\CartItem.cs",
@@ -46,7 +213,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 11,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Mobile Devices Web Shop\\Properties\\launchSettings.json",
@@ -58,7 +225,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 12,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Program.cs",
               "RelativeDocumentMoniker": "Mobile Devices Web Shop\\Program.cs",
@@ -66,12 +233,11 @@
               "RelativeToolTip": "Mobile Devices Web Shop\\Program.cs",
               "ViewState": "AgIAACcAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-03T19:30:52.441Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-03T19:30:52.441Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 13,
               "Title": "Mobile Devices Web Shop.csproj",
               "DocumentMoniker": "C:\\Users\\AD\\Desktop\\Mobile Devices Web Shop\\Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj",
               "RelativeDocumentMoniker": "Mobile Devices Web Shop\\Mobile Devices Web Shop.csproj",

@@ -285,3 +285,4 @@ C:\Users\AD\Desktop\Mobile Devices Web Shop\Mobile Devices Web Shop\obj\Debug\ne
 C:\Users\AD\Desktop\Mobile Devices Web Shop\Mobile Devices Web Shop\obj\Debug\net8.0\Mobile Devices Web Shop.pdb
 C:\Users\AD\Desktop\Mobile Devices Web Shop\Mobile Devices Web Shop\obj\Debug\net8.0\Mobile Devices Web Shop.genruntimeconfig.cache
 C:\Users\AD\Desktop\Mobile Devices Web Shop\Mobile Devices Web Shop\obj\Debug\net8.0\ref\Mobile Devices Web Shop.dll
+C:\Users\AD\Desktop\Mobile Devices Web Shop\Mobile Devices Web Shop\obj\Debug\net8.0\Mobile Devices Web Shop.sourcelink.json

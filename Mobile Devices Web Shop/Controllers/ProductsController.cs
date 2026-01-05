@@ -13,7 +13,7 @@ namespace Mobile_Devices_Web_Shop.Controllers
             return Ok(DataStore.Products);
         }
 
-        // ⭐ OVO JE KRITIČNO ZA product.html
+       
         [HttpGet("{id}")]
         public IActionResult GetById(int id)
         {
